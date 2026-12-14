@@ -138,7 +138,7 @@ df_hungry_ages = None
 
 ### Step 8
 
-Return the name, age, and breed for the 4 oldest dogs. Sort the result alphabetically based on the breed.
+Return the name, age, and breed for the 4 oldest dogs. Sort the result alphabetically based on the age and then the breed.
 
 ```python
 # STEP 8
